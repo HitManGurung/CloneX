@@ -12,6 +12,11 @@ namespace CloneX
         {
             this.originalPost = originalPost;
         }
+        
+        public Post OriginalPost
+        {
+            get { return originalPost; }
+        }
 
         public override void DisplayPost()
         {

@@ -12,7 +12,7 @@ namespace CloneX
         private List<Post> posts;
         private List<User> following;
 
-        public User(int userId, string udername, string password)
+        public User(int userId, string username, string password)
         {
             this.userId = userId;
             this.username = username;
@@ -43,6 +43,11 @@ namespace CloneX
             Post post = new TextPost(0, this, content);
             posts.Add(post);
             return post;
+        }
+
+        public void Follow(User user)
+        {
+            following.Add(user);
         }
 
         //follow a user

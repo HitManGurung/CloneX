@@ -15,6 +15,11 @@ namespace CloneX
             posts = new List<Post>();
         }
 
+        public List<User> Users
+        {
+            get { return users; }
+        }
+
         //register a user
         public void RegisterUser(string username, string password)
         {
